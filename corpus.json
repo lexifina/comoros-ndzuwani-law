@@ -1,0 +1,11 @@
+{
+  "path": "comoros/ndzuwani/acts",
+  "corpus": "km/ndzuwani/acts",
+  "name": "Ndzuwani (Anjouan), Comoros: texts of the autonomous island",
+  "language": "fr",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "history_from": "2002-03-10",
+  "coverage": "the Loi fondamentale (basic law) of the autonomous island of Ndzuwani (Anjouan) of 2002-03-10, one file per article, from a secondary copy (Anjouan.net)",
+  "record_note": "Secondary copies, marked Source-copy in each commit; for anything that matters, read the original."
+}
